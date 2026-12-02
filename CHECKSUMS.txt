@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+31764c5f78bf83552838a55dc134b2cbee57ad31bb95a078006eee6627df905a  sc_racing_recommended_win_lin_v1.0.0.zip
+a0f54660090732a2f36cf2fa298ddc44aa0ee24a9fefd4c5edf821f35694fb5d  install_racing_recommended.ps1
